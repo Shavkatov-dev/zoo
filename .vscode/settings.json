@@ -1,0 +1,7 @@
+{
+  "editor.tokenColorCustomizations": {},
+  "workbench.colorTheme": "Default Dark Modern",
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  }
+}
